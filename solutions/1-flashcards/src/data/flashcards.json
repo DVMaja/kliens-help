@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "difficulty": "Könnyű",
+    "question": "Mi a JSX?",
+    "answer": "A JSX egy szintaxis kiterjesztés JavaScript-hez, amely lehetővé teszi HTML-szerű kód írását JavaScript fájlokban."
+  },
+  {
+    "id": 2,
+    "difficulty": "Közepes",
+    "question": "Mi történik, ha egy React komponensben közvetlenül módosítjuk a props értékét?",
+    "answer": "A props módosítása nem engedélyezett, mert a props csak olvasható (read-only)."
+  },
+  {
+    "id": 3,
+    "difficulty": "Közepes",
+    "question": "Mi a különbség a useEffect-ben a [] és a [value] dependency array között?",
+    "answer": "A [] csak egyszer fut le (mount), míg a [value] minden value változásnál újrafut."
+  },
+  {
+    "id": 4,
+    "difficulty": "Közepes",
+    "question": "Miért használunk useCallback hook-ot?",
+    "answer": "A useCallback memoizálja a függvényt, hogy elkerüljük a felesleges újrarendereléseket."
+  },
+  {
+    "id": 5,
+    "difficulty": "Közepes",
+    "question": "Mi a különbség a controlled és uncontrolled komponensek között?",
+    "answer": "A controlled komponens állapotát React kezeli, míg az uncontrolled-ét a DOM."
+  },
+  {
+    "id": 6,
+    "difficulty": "Nehéz",
+    "question": "Mi a React.memo és mikor érdemes használni?",
+    "answer": "A React.memo egy HOC, ami megakadályozza a felesleges renderelést, ha a props nem változott."
+  },
+  {
+    "id": 7,
+    "difficulty": "Nehéz",
+    "question": "Mi a React.useRef fő használati esete?",
+    "answer": "A useRef DOM elemekre való közvetlen hivatkozásra és értékek megőrzésére szolgál renderelések között."
+  },
+  {
+    "id": 8,
+    "difficulty": "Nehéz",
+    "question": "Mi a React.lazy és Suspense célja?",
+    "answer": "A kód szétosztására (code splitting) és a komponensek késleltetett betöltésére szolgálnak."
+  },
+  {
+    "id": 9,
+    "difficulty": "Nehéz",
+    "question": "Mi a React Context API legnagyobb hátránya?",
+    "answer": "A Context API minden feliratkozó komponenst újrarenderel, ha a context értéke változik."
+  },
+  {
+    "id": 10,
+    "difficulty": "Nehéz",
+    "question": "Mi a React Server Components fő előnye?",
+    "answer": "A szerveren történő renderelés és a kliensre küldött kód mennyiségének csökkentése."
+  }
+]

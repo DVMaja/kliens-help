@@ -1,0 +1,225 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f4f4f4;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.game-container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+h1,
+h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.game-area {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.secret-code {
+  margin-bottom: 20px;
+}
+
+.secret-code .code-pegs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.secret-code .peg {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  display: inline-block;
+}
+
+.secret-code .peg.hidden {
+  background-color: #555 !important;
+}
+
+.guesses {
+  width: 100%;
+  border: 1px solid #eee;
+  padding: 10px;
+  border-radius: 4px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.guess-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-bottom: 1px dashed #eee;
+}
+
+.guess-pegs {
+  display: flex;
+  gap: 8px;
+}
+
+.peg {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+.peg.empty {
+  background-color: #eee;
+}
+
+.feedback-pegs {
+  display: flex;
+  gap: 4px;
+  width: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feedback {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  display: inline-block;
+}
+
+.feedback.black {
+  background-color: black;
+}
+
+.feedback.white {
+  background-color: white;
+}
+
+.feedback.empty-feedback {
+  background-color: #eee;
+  border: 1px dashed #ccc;
+}
+
+/* Színpaletta */
+.color-palette {
+  margin-top: 5px;
+}
+
+.palette-colors {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.palette-peg {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.current-guess {
+  margin-top: 5x;
+  padding-top: 5px;
+  border-top: 1px solid #eee;
+}
+
+.current-guess .guess-pegs {
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.current-guess .peg {
+  cursor: pointer;
+  border: 2px solid #ccc;
+}
+
+.current-guess .peg:hover.empty {
+  background-color: #ddd;
+}
+
+.submit-guess,
+.new-game {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-guess:hover,
+.new-game:hover {
+  background-color: #45a049;
+}
+
+.game-status {
+  margin-top: 20px;
+  font-size: 1.1em;
+  color: #555;
+  min-height: 1.5em;
+}
+
+@media (max-width: 600px) {
+  .game-container {
+    padding: 20px;
+  }
+
+  .guess-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .guess-pegs {
+    margin-bottom: 10px;
+  }
+
+  .feedback-pegs {
+    justify-content: flex-start;
+    width: auto;
+  }
+}
+
+.red {
+  background-color: red;
+}
+.blue {
+  background-color: blue;
+}
+.green {
+  background-color: green;
+}
+.purple {
+  background-color: purple;
+}
+.orange {
+  background-color: orange;
+}
+.yellow {
+  background-color: yellow;
+}
